@@ -1,0 +1,19 @@
+{
+  "total_restaurants": 9551,
+  "total_countries": 15,
+  "total_cities": 140,
+  "total_continents": 6,
+  "total_unique_cuisines": 145,
+  "india_restaurants": 8652,
+  "india_share_pct": 90.6,
+  "rest_of_world_restaurants": 899,
+  "rated_restaurants": 7403,
+  "unrated_restaurants": 2148,
+  "avg_rating_rated_only": 3.44,
+  "valid_coords_count": 9052,
+  "missing_or_zero_coords_count": 499,
+  "missing_or_zero_cost_count": 18,
+  "unknown_cuisine_count": 9,
+  "online_delivery_pct": 25.7,
+  "table_booking_pct": 12.1
+}
